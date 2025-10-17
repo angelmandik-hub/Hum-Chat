@@ -1,0 +1,6 @@
+/* Non-critical styles split out to avoid render blocking */
+/* In a real app, move most of the CSS here and keep only above-the-fold critical rules inline. */
+
+/* Example: animations, less-critical panels, modals tuning, etc. */
+.content-panel { transition: opacity 120ms ease-in-out; }
+.modal { backdrop-filter: blur(1px); }
